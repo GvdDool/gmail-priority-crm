@@ -1,0 +1,17 @@
+Setting,Value,Notes
+Days to scan,60,Primary window
+Min thread depth,3,Minimum messages for "real conversation"
+Forgotten threshold (days),14,How old before it counts as forgotten
+Max results,25,Gmail API batch size
+Skip strings,"noreply, alert, notification, newsletter, googlecloud, mailer-daemon",List of words to skip in sender addresses
+Skip header strings,"password, connection, connect",
+Junk label name,Junk,The system label to ignore
+Gemini API Key,YOUR_API_KEY_HERE,Get one at aistudio.google.com
+Min score threshold,4,Minimum score to be considered a lead
+Platform domains,"linkedin.com, eventbrite.com, mailchimp.com, substack.com",Comma-separated
+,,
+Max Results Level 1,10,
+Max Results Level 2,25,
+Max Results Level 3,100,
+Max Results Level 4,150,
+Max Results Level 5,250,max (499) - careful with this, it burns through API calls
